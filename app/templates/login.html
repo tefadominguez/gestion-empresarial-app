@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-center align-items-center" style="height: 80vh;">
+
+    <div class="glass-card" style="width: 380px;">
+
+        <h3 class="text-center mb-4">Bienvenido</h3>
+
+        {% if error %}
+        <div class="alert alert-danger">{{ error }}</div>
+        {% endif %}
+
+        <form method="POST">
+
+            <input type="email" name="email" class="form-control mb-3" placeholder="Email">
+            <input type="password" name="password" class="form-control mb-3" placeholder="Contraseña">
+
+            <button class="btn btn-primary w-100">Ingresar</button>
+
+        </form>
+
+        <div class="text-center mt-3">
+            <a href="/register" class="text-light">Crear cuenta</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

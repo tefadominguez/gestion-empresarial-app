@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h3>Editar Empleado</h3>
+
+<form method="POST">
+    <input name="nombre" value="{{ empleado.nombre }}" class="form-control mb-2">
+    <input name="email" value="{{ empleado.email }}" class="form-control mb-2">
+    <input name="puesto" value="{{ empleado.puesto }}" class="form-control mb-2">
+
+    <button class="btn btn-primary">Guardar</button>
+    <a href="/empleados" class="btn btn-secondary">Volver</a>
+</form>
+
+{% endblock %}

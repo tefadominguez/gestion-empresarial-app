@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="form-container">
+
+    <div class="glass-card">
+
+        <h4 class="mb-4">Nuevo Cliente</h4>
+
+        <form method="POST">
+
+            <input type="text" name="nombre" class="form-control mb-3" placeholder="Nombre">
+            <input type="email" name="email" class="form-control mb-3" placeholder="Email">
+            <input type="text" name="telefono" class="form-control mb-3" placeholder="Teléfono">
+
+            <div class="d-flex gap-2">
+                <button class="btn btn-success">Crear</button>
+                <a href="/clientes" class="btn btn-secondary">Volver</a>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}
